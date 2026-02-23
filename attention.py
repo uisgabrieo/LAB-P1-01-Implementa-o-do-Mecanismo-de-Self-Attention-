@@ -23,7 +23,7 @@ def scaled_dot_product_attention(q, k, v, retornar_pesos=False):
     # Multiplica Q pela transposta de K
     pontuacoes_brutas = np.dot(q, k.T)
 
-    # Fator de escala (raiz de d_k) para evitar valores muito grandes no softmax
+    # raiz de dimensao
     fator_escala = np.sqrt(dimensao)
 
     # Q . K^T / raiz de dimensao
